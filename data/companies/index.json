@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-11-30T13:43:19Z",
+"updated_at": "2026-12-07T13:29:57Z",
 "countries": [
 {
 "c": "AT",
@@ -26,7 +26,7 @@
 {
 "c": "BE",
 "name": "Belgium",
-"count": 410,
+"count": 390,
 "types": {
 "Bank": 80,
 "Investment firm": 28,
@@ -34,7 +34,7 @@
 "Systematic internaliser": 1,
 "EVC": 7,
 "Pension fund": 165,
-"Insurer": 96,
+"Insurer": 76,
 "AIFM": 21,
 "UCITS management company": 7,
 "Multilateral trading facility": 2,
@@ -48,7 +48,7 @@
 "name": "Bulgaria",
 "count": 210,
 "types": {
-"Bank": 23,
+"Bank": 22,
 "Investment firm": 50,
 "Systematic internaliser": 4,
 "European Crowdfunding Service Provider": 5,
@@ -86,9 +86,9 @@
 {
 "c": "CZ",
 "name": "Czechia",
-"count": 229,
+"count": 230,
 "types": {
-"Investment firm": 46,
+"Investment firm": 47,
 "Multilateral trading facility": 3,
 "Organised trading facility": 1,
 "Bank": 46,
@@ -105,16 +105,16 @@
 {
 "c": "DE",
 "name": "Germany",
-"count": 2818,
+"count": 2814,
 "types": {
 "Bank": 1239,
 "Investment firm": 1857,
-"Systematic internaliser": 18,
+"Systematic internaliser": 19,
 "EVC": 76,
 "Multilateral trading facility": 12,
-"AIFM": 134,
+"AIFM": 133,
 "UCITS management company": 36,
-"Insurer": 323,
+"Insurer": 320,
 "Pension fund": 273,
 "Regulated market": 8,
 "European Crowdfunding Service Provider": 2,
@@ -170,7 +170,7 @@
 {
 "c": "ES",
 "name": "Spain",
-"count": 2365,
+"count": 2363,
 "types": {
 "Bank": 187,
 "Investment firm": 311,
@@ -178,7 +178,7 @@
 "EVC": 95,
 "UCITS management company": 110,
 "Pension fund": 1224,
-"Insurer": 254,
+"Insurer": 252,
 "Financial institution": 53,
 "European Crowdfunding Service Provider": 28,
 "ESF": 8,
@@ -212,17 +212,17 @@
 {
 "c": "FR",
 "name": "France",
-"count": 1585,
+"count": 1589,
 "types": {
 "Bank": 394,
 "Investment firm": 269,
 "Systematic internaliser": 10,
 "AIFM": 567,
-"European Crowdfunding Service Provider": 57,
+"European Crowdfunding Service Provider": 60,
 "Financial institution": 132,
-"Insurer": 234,
+"Insurer": 238,
 "Pension fund": 23,
-"UCITS management company": 225,
+"UCITS management company": 223,
 "EVC": 4,
 "Multilateral trading facility": 8,
 "Organised trading facility": 7,
@@ -273,11 +273,11 @@
 {
 "c": "HU",
 "name": "Hungary",
-"count": 299,
+"count": 297,
 "types": {
 "AIFM": 135,
 "UCITS management company": 24,
-"Insurer": 36,
+"Insurer": 35,
 "Pension fund": 28,
 "Bank": 40,
 "Investment firm": 32,
@@ -291,14 +291,14 @@
 {
 "c": "IE",
 "name": "Ireland",
-"count": 2526,
+"count": 2527,
 "types": {
 "Bank": 237,
 "Investment firm": 116,
 "Systematic internaliser": 11,
 "Pension fund": 1799,
 "AIFM": 109,
-"Insurer": 201,
+"Insurer": 202,
 "EVC": 13,
 "UCITS management company": 92,
 "Approved reporting mechanism": 2,
@@ -327,7 +327,7 @@
 "name": "Italy",
 "count": 1021,
 "types": {
-"Bank": 415,
+"Bank": 416,
 "Investment firm": 460,
 "Systematic internaliser": 7,
 "AIFM": 103,
@@ -336,7 +336,7 @@
 "Pension fund": 168,
 "EVC": 24,
 "Central bank": 1,
-"European Crowdfunding Service Provider": 37,
+"European Crowdfunding Service Provider": 36,
 "Multilateral trading facility": 3,
 "Regulated market": 2,
 "Financial institution": 12
@@ -376,7 +376,7 @@
 {
 "c": "LU",
 "name": "Luxembourg",
-"count": 828,
+"count": 826,
 "types": {
 "Bank": 124,
 "Investment firm": 139,
@@ -384,7 +384,7 @@
 "AIFM": 272,
 "UCITS management company": 153,
 "Financial institution": 19,
-"Insurer": 281,
+"Insurer": 279,
 "EVC": 20,
 "Central bank": 1,
 "Pension fund": 13,
@@ -434,12 +434,12 @@
 {
 "c": "NL",
 "name": "Netherlands",
-"count": 889,
+"count": 888,
 "types": {
 "Bank": 92,
 "Investment firm": 221,
 "Systematic internaliser": 9,
-"Insurer": 168,
+"Insurer": 167,
 "AIFM": 118,
 "EVC": 59,
 "UCITS management company": 15,
@@ -471,12 +471,12 @@
 {
 "c": "PL",
 "name": "Poland",
-"count": 1223,
+"count": 1222,
 "types": {
 "AIFM": 384,
 "Bank": 568,
 "UCITS management company": 24,
-"Insurer": 50,
+"Insurer": 49,
 "Investment firm": 38,
 "Pension fund": 180,
 "ESF": 1,
@@ -491,13 +491,13 @@
 {
 "c": "PT",
 "name": "Portugal",
-"count": 548,
+"count": 549,
 "types": {
 "Bank": 138,
 "Investment firm": 84,
 "Pension fund": 241,
+"Insurer": 38,
 "European Crowdfunding Service Provider": 5,
-"Insurer": 37,
 "AIFM": 60,
 "EVC": 3,
 "Central bank": 1,
@@ -510,9 +510,9 @@
 {
 "c": "RO",
 "name": "Romania",
-"count": 180,
+"count": 179,
 "types": {
-"Insurer": 38,
+"Insurer": 37,
 "AIFM": 23,
 "Investment firm": 25,
 "UCITS management company": 14,
@@ -565,7 +565,7 @@
 {
 "c": "SK",
 "name": "Slovakia",
-"count": 125,
+"count": 124,
 "types": {
 "Bank": 25,
 "Investment firm": 26,
@@ -573,7 +573,7 @@
 "UCITS management company": 4,
 "European Crowdfunding Service Provider": 6,
 "Pension fund": 35,
-"Insurer": 26,
+"Insurer": 25,
 "Multilateral trading facility": 1,
 "Regulated market": 1,
 "EVC": 2,

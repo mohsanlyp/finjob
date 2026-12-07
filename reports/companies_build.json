@@ -1,16 +1,16 @@
 {
- "started": "2026-11-30T13:42:53Z",
+ "started": "2026-12-07T13:29:35Z",
  "sources": {
   "esma": {
-   "entities": 13908,
-   "kept_active_head_offices": 10543
+   "entities": 13913,
+   "kept_active_head_offices": 10544
   },
   "ecb_mfi": {
    "links": [
-    "/stats/money/mfi/general/html/dla/mfi_MID/mfi_csv_261127.csv",
-    "/stats/money/mfi/general/html/dla/mfi_MID/mfi_csv_261127.csv.gz",
-    "/stats/money/mfi/general/html/dla/mfi_MID/mfi_csv_update_261127.csv",
-    "/stats/money/mfi/general/html/dla/mfi_MID/mfi_csv_update_261127.csv.gz"
+    "/stats/money/mfi/general/html/dla/mfi_MID/mfi_csv_261204.csv",
+    "/stats/money/mfi/general/html/dla/mfi_MID/mfi_csv_261204.csv.gz",
+    "/stats/money/mfi/general/html/dla/mfi_MID/mfi_csv_update_261204.csv",
+    "/stats/money/mfi/general/html/dla/mfi_MID/mfi_csv_update_261204.csv.gz"
    ],
    "header": [
     "RIAD_CODE",
@@ -28,19 +28,19 @@
     "HEAD_LEI",
     "REPORT"
    ],
-   "rows": 5321,
-   "kept": 4927,
+   "rows": 5320,
+   "kept": 4926,
    "box_values": {
-    "Credit Institution": 4607,
+    "Credit Institution": 4606,
     "Money Market Fund": 394,
     "Other Institution": 291,
     "Central Bank": 29
    }
   },
   "ecb_insurers": {
-   "member": "IC_Overview/IC_2026_Q2.xlsx",
+   "member": "IC_Overview/IC_2026_Q3.xlsx",
    "headers": {
-    "IC_2026_Q2": [
+    "IC_2026_Q3": [
      "Country of residence",
      "ID",
      "LEI",
@@ -57,7 +57,7 @@
     ]
    },
    "kept": {
-    "IC_2026_Q2": 2168
+    "IC_2026_Q3": 2142
    }
   },
   "ecb_pension": {
@@ -88,7 +88,7 @@
    "rows": 831
   }
  },
- "total": 19237,
+ "total": 19210,
  "countries": 31,
  "no_country": 0
 }
