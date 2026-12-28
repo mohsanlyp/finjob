@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-21T10:37:48Z",
+"updated_at": "2026-12-28T11:33:21Z",
 "countries": [
 {
 "c": "AT",
@@ -26,10 +26,10 @@
 {
 "c": "BE",
 "name": "Belgium",
-"count": 389,
+"count": 388,
 "types": {
 "Bank": 79,
-"Investment firm": 28,
+"Investment firm": 27,
 "European Crowdfunding Service Provider": 10,
 "Systematic internaliser": 1,
 "EVC": 7,
@@ -105,10 +105,10 @@
 {
 "c": "DE",
 "name": "Germany",
-"count": 2814,
+"count": 2813,
 "types": {
 "Bank": 1239,
-"Investment firm": 1857,
+"Investment firm": 1856,
 "Systematic internaliser": 19,
 "EVC": 76,
 "Multilateral trading facility": 13,
@@ -170,10 +170,10 @@
 {
 "c": "ES",
 "name": "Spain",
-"count": 2361,
+"count": 2364,
 "types": {
-"Bank": 186,
-"Investment firm": 311,
+"Bank": 187,
+"Investment firm": 312,
 "AIFM": 341,
 "EVC": 95,
 "UCITS management company": 110,
@@ -217,7 +217,7 @@
 "types": {
 "Bank": 393,
 "Investment firm": 269,
-"Systematic internaliser": 10,
+"Systematic internaliser": 9,
 "AIFM": 567,
 "European Crowdfunding Service Provider": 62,
 "Financial institution": 132,
@@ -274,14 +274,14 @@
 {
 "c": "HU",
 "name": "Hungary",
-"count": 294,
+"count": 292,
 "types": {
 "AIFM": 135,
-"UCITS management company": 24,
+"UCITS management company": 23,
 "Insurer": 35,
 "Pension fund": 28,
 "Bank": 40,
-"Investment firm": 32,
+"Investment firm": 31,
 "Systematic internaliser": 6,
 "Regulated market": 2,
 "Approved publication arrangement": 1,
@@ -292,7 +292,7 @@
 {
 "c": "IE",
 "name": "Ireland",
-"count": 2533,
+"count": 2534,
 "types": {
 "Bank": 238,
 "Investment firm": 119,
@@ -303,7 +303,7 @@
 "EVC": 13,
 "UCITS management company": 92,
 "Approved reporting mechanism": 2,
-"Financial institution": 29,
+"Financial institution": 30,
 "European Crowdfunding Service Provider": 7,
 "Central bank": 1,
 "Multilateral trading facility": 4,
@@ -349,7 +349,7 @@
 "count": 113,
 "types": {
 "AIFM": 17,
-"UCITS management company": 12,
+"UCITS management company": 11,
 "Investment firm": 94,
 "Multilateral trading facility": 1,
 "Systematic internaliser": 1
@@ -377,13 +377,13 @@
 {
 "c": "LU",
 "name": "Luxembourg",
-"count": 825,
+"count": 823,
 "types": {
 "Bank": 122,
 "Investment firm": 139,
 "Systematic internaliser": 3,
-"AIFM": 272,
-"UCITS management company": 153,
+"AIFM": 274,
+"UCITS management company": 148,
 "Financial institution": 19,
 "Insurer": 279,
 "EVC": 20,
@@ -459,12 +459,12 @@
 {
 "c": "NO",
 "name": "Norway",
-"count": 196,
+"count": 195,
 "types": {
 "AIFM": 68,
 "Investment firm": 93,
 "EVC": 21,
-"UCITS management company": 26,
+"UCITS management company": 25,
 "Systematic internaliser": 1,
 "Multilateral trading facility": 1,
 "Regulated market": 2
